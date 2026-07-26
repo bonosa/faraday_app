@@ -876,7 +876,7 @@ function buildFlags(doc, fields){
   const has = k => fields.some(f => f.key === k);
 
   // Low text yield — usually a poor scan or an image-only PDF
-  if(doc.trim().length < 120
+  if(doc.trim().length < 120){
     flags.push({ level:'warn', text:'Only '+doc.trim().length+' characters recovered — the scan may be low quality, or the PDF may be image-only. The summary will be limited.' });
   }
 
